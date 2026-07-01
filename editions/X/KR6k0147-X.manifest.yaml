@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6k0147/X/v1
+canonical_location: https://kanripo.org/bkk/KR6k0147/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 釋四分戒本序
+  identifiers:
+    krp: KR6k0147
+    cbeta: X40n0715
+    cbeta_old_id: X40n0715
+    authorityid: CA0002786
+    json_key: X0715
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X40/X40n0715.xml
+    old_id: X40n0715
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0147_000-X.yaml, hash: 'sha256:a6d215d41d85176f7c52eda8bcd6a8f684228402317f02478e29b198ca6bf75a'}
+  - {seq: 1, filename: KR6k0147_001-X.yaml, hash: 'sha256:a29117e9b3193fbcf0b031337ae8ca34a00e3c05957249500e72c982c6d9a552'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0147_000-X.markers.yaml, hash: 'sha256:ec1b56d6f9897b8b6e7cab7532edfed8bc5ed834e884bf00c986616001522419'}
+  - {seq: 1, role: markers, filename: assets/KR6k0147_001-X.markers.yaml, hash: 'sha256:af225d1c762901db57163f4ee63bd8fc196abe7d2b7d1c2ae749d771a46cde8d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0147_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 5003
+  label: 釋戒本序
+  type: juan
+  level: 1
+hash: sha256:d99bc04817e74e9ac4a4ba870b7eb95cd8374c7b990aabcddd89487ad7aaf001

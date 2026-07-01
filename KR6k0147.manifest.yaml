@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6k0147/v1
+canonical_location: https://kanripo.org/bkk/KR6k0147/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 釋四分戒本序
+  identifiers:
+    alt_id:
+    - X40n0715
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X40/X40n0715.xml
+    old_id: X40n0715
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0147_000.yaml, hash: 'sha256:a6d215d41d85176f7c52eda8bcd6a8f684228402317f02478e29b198ca6bf75a'}
+  - {seq: 1, filename: KR6k0147_001.yaml, hash: 'sha256:7f1444e66878a58884e0afc05ffc859a8866a37341a3a8cf01e67632ea93755e'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6k0147_001.markers.yaml, hash: 'sha256:fc5b81203919da2bc5ad7bc79854a28f1b85d918846b3eca3689ee00e6ca57db'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0147_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 5003
+  label: 釋戒本序
+  type: juan
+  level: 1
+hash: sha256:589008736274ab812a0d3b350c3a8ae8b1fa4a5306bd33b4567193c6a8931e1f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
